@@ -31,6 +31,6 @@ Fabric Loom: 1.20.2
 > Task :assemble
 > Task :build
 
-BUILD SUCCESSFUL in 28s
+BUILD SUCCESSFUL in 30s
 4 actionable tasks: 4 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.4/userguide/configuration_cache_enabling.html
